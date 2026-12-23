@@ -1,0 +1,26 @@
+{
+	"name": "rankplus-accessibility",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"license": "GPL-2.0-or-later",
+	"main": "dist/index.mjs",
+	"exports": {
+		".": {
+			"import": "./dist/index.mjs",
+			"types": "./dist/index.d.mts"
+		},
+		"./sandbox": "./dist/plugin.mjs"
+	},
+	"files": ["dist", "emdash-plugin.jsonc"],
+	"scripts": {
+		"validate": "emdash-plugin validate",
+		"build": "emdash-plugin build",
+		"test": "emdash-plugin validate && emdash-plugin build && vitest run",
+		"typecheck": "tsc --noEmit",
+		"bundle": "emdash-plugin bundle"
+	},
+	"peerDependencies": {
+		"emdash": ">=1.8.0"
+	}
+}

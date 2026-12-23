@@ -1,0 +1,46 @@
+{
+	"$schema": "../node_modules/@emdash-cms/plugin-cli/schemas/emdash-plugin.schema.json",
+
+	"slug": "rankplus-accessibility",
+	"publisher": "did:plc:p4wuweamqcql3g3z3kbckeyx",
+
+	"name": "Rank+ - Website Accessibility",
+	"description": "An accessibility toolbar: visitors adjust text size, contrast, spacing and navigation, or have text read aloud.",
+	"keywords": ["accessibility", "a11y", "accessibility toolbar", "high contrast", "text to speech"],
+	"repo": "https://github.com/rankplusai/emdash-accessibility-directory",
+	"license": "GPL-2.0-or-later",
+	"author": { "name": "Rank+", "url": "https://www.rankplus.io/" },
+	"security": { "url": "https://www.rankplus.io/en/contact/" },
+
+	// The listing's texts and pictures.
+	"sections": {
+		"description": { "file": "./docs/description.md" },
+		"installation": { "file": "./docs/installation.md" },
+		"faq": { "file": "./docs/faq.md" },
+		"changelog": { "file": "./docs/changelog.md" },
+		"security": { "file": "./docs/security.md" }
+	},
+	"release": {
+		// The version it was tested on.
+		"requires": { "env:emdash": ">=1.8.0" },
+		"artifacts": {
+			"icon": { "file": "./images/icon.png" },
+			"banner": { "file": "./images/banner.png" },
+			"screenshots": [
+				{ "file": "./images/screenshot-1-toolbar.png" },
+				{ "file": "./images/screenshot-2-contrast.png" },
+				{ "file": "./images/screenshot-3-hebrew.png" },
+				{ "file": "./images/screenshot-4-tools.png" },
+				{ "file": "./images/screenshot-5-setup.png" }
+			]
+		}
+	},
+
+	// No access to site content or the outside world.
+	"capabilities": [],
+	"allowedHosts": [],
+
+	"admin": {
+		"pages": [{ "path": "/accessibility", "label": "Accessibility", "icon": "person-arms-spread" }]
+	}
+}
