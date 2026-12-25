@@ -35,7 +35,7 @@ const enable = () => host.admin.submit(PAGE, "save_toolbar", { enabled: true });
 
 describe("the public routes", () => {
 	it("say the toolbar is off on a fresh install", async () => {
-		expect(await data("config")).toEqual({ v: expect.stringMatching(/^1\.0\.0-[0-9a-f]{8}$/), enabled: false });
+		expect(await data("config")).toEqual({ v: expect.stringMatching(/^1\.0\.1-[0-9a-f]{8}$/), enabled: false });
 	});
 
 	it("give the settings once the toolbar is switched on", async () => {
