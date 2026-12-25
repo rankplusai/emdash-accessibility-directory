@@ -4,7 +4,7 @@
 	"slug": "rankplus-accessibility",
 	"publisher": "did:plc:p4wuweamqcql3g3z3kbckeyx",
 
-	"name": "Rank+ - Website Accessibility",
+	"name": "Accessibility+ - Accessibility toolbar by Rank+",
 	"description": "An accessibility toolbar: visitors adjust text size, contrast, spacing and navigation, or have text read aloud.",
 	"keywords": ["accessibility", "a11y", "accessibility toolbar", "high contrast", "text to speech"],
 	"repo": "https://github.com/rankplusai/emdash-accessibility-directory",

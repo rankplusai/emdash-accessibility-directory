@@ -1,4 +1,4 @@
-# Rank+ - Website Accessibility for EmDash: the directory plugin
+# Accessibility+ - Accessibility toolbar by Rank+ for EmDash: the directory plugin
 
 An accessibility toolbar for EmDash sites. Visitors open it from a button on the page and adjust the site to the way they read, see and navigate.
 
